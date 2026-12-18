@@ -198,6 +198,11 @@ button:focus-visible {
   font-weight: 600;
 }
 
+.hero-read-time {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
 /* Seamless Frameless Illustrations — Centered on Paper */
 .hero-figure {
   width: 100%;
