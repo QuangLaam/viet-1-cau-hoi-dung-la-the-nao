@@ -148,7 +148,7 @@ button:focus-visible {
   width: 100%;
   max-width: var(--col-reading);
   margin: 0 auto;
-  text-align: center;
+  text-align: left;
 }
 
 .hero-kicker {
@@ -183,7 +183,7 @@ button:focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: var(--space-1) var(--space-3);
   font-family: var(--font-main);
   font-size: var(--text-xs);
